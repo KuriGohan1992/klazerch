@@ -1,0 +1,61 @@
+﻿@model IEnumerable<Klazerch.BusLogic.Model.tblSchedule>
+@{
+    ViewData["Title"] = "Add New Schedule";
+}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card dark-card shadow">
+                <div class="card-header">
+                    <h3 class="mb-0">Add New Schedule</h3>
+                </div>
+                <div class="card-body">
+                    <form id="addScheduleForm">
+                        <div class="row mb-3">
+                            <div class="col-md-4">
+                                <label for="section" class="form-label">Section</label>
+                                <input type="text" class="form-control dark-input" id="section" name="section" placeholder="BSCS-2A" required />
+                            </div>
+                            <div class="col-md-4">
+                                <label for="room" class="form-label">Room</label>
+                                <input type="text" class="form-control dark-input" id="room" name="room" placeholder="307" required />
+                            </div>
+                            <div class="col-md-4">
+                                <label for="instructor" class="form-label">Instructor</label>
+                                <input type="text" class="form-control dark-input" id="instructor" name="instructor" placeholder="Castillo Joven Albert" />
+                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col-md-4">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control dark-input" id="subject" name="subject" placeholder="GEHISTO" required />
+                            </div>
+                            <div class="col-md-8">
+                                <label for="description" class="form-label">Description</label>
+                                <input type="text" class="form-control dark-input" id="description" name="description" placeholder="Readings in the Philippine History" required />
+                            </div>
+                        </div>
+                        <div class="row mb-4">
+                            <div class="col-md-4">
+                                <label for="startTime" class="form-label">Start Time</label>
+                                <input type="time" class="form-control dark-input" id="startTime" name="startTime" required />
+                            </div>
+                            <div class="col-md-4">
+                                <label for="endTime" class="form-label">End Time</label>
+                                <input type="time" class="form-control dark-input" id="endTime" name="endTime" required />
+                            </div>
+                            <div class="col-md-4">
+                                <label for="days" class="form-label">Days</label>
+                                <input type="text" class="form-control dark-input" id="days" name="days" placeholder="MH" required />
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-end">
+                            <button type="submit" class="btn btn-primary-dark me-2">Add</button>
+                            <a href="/Schedule/Index" class="btn btn-secondary-dark">Cancel</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,90 @@
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+}
+
+table {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 1rem;
+    background-color: transparent;
+}
+
+    table th {
+        font-weight: 600;
+    }
+
+    table th, table td {
+        padding: 0.75rem;
+        vertical-align: top;
+        border-top: 1px solid #dee2e6;
+    }
+
+    table thead th {
+        vertical-align: bottom;
+        border-bottom: 2px solid #dee2e6;
+    }
+
+    table tbody + tbody {
+        border-top: 2px solid #dee2e6;
+    }
+
+td:last-child {
+    white-space: nowrap;
+}
+
+td:first-child {
+    white-space: nowrap;
+}
+
+.dark-card {
+    background-color: #111827;
+    color: #e5e7eb;
+    border: 1px solid #1f2937;
+}
+
+.dark-card .card-header {
+    background-color: #1f2937;
+    border-bottom: 1px solid #374151;
+    color: #ffffff;
+}
+
+.dark-input {
+    background-color: #1e293b;
+    color: #e5e7eb;
+    border: 1px solid #334155;
+}
+
+.dark-input::placeholder {
+    color: #94a3b8;
+}
+
+.btn-primary-dark {
+    background-color: #06b6d4;
+    color: white;
+    border: none;
+}
+
+.btn-secondary-dark {
+    background-color: #4b5563;
+    color: white;
+    border: none;
+}
